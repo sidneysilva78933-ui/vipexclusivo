@@ -1,0 +1,6 @@
+{
+  "name": "Privacy - Verificação de Idade",
+  "description": "Página de verificação de idade para acesso a conteúdo VIP exclusivo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
